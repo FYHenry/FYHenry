@@ -9,9 +9,11 @@
 
 # FYHenry
 
-## Boulot
+## Autres dépôts
 
-* **Concepteur-développeur Web**.
+[Codeberge](https://codeberg.org/FHenry)
+
+[Forge April](https://forge.april.org/fhenry2)
 
 ## Identité
 
@@ -20,7 +22,8 @@
 * Âge : `${CHUTE_DU_MUR}` ;
 * Espèce : Gnou ;
 * Habitat : France, Occitanie */oksitani/* ;
-* Clef publique : `0xBA7C98E24D38F2DE56F6CEA8C39FD67EBC82E5C9`.
+* Clef publique : `0xD8AED06C5A106266BB608773D752390BFF432D86`.
+* Mastodon : [fhenry2@pouet.chapril.org](https://pouet.chapril.org/@fhenry2)
 
 ## Système
 
@@ -31,10 +34,10 @@
 * RAM : Kingston 2x8 GiB
 * ROM : HDD Seagate 931 GB + SSD Force MP510 250 GB
 * WiFi : Broadcom BCM4360 ;
-* OS : Debian 11 GNU/Linux (Bullseye) ;
+* OS : Debian 13 GNU/Linux (Trixie) ;
 * WM : Mutter (Wayland) ;
-* DE : GNOME 3 ;
-* Shell : Bash 5.
+* DE : GNOME ;
+* Shell : Bash.
 
 ## Loisirs
 
@@ -49,7 +52,7 @@
 * ExpressJS ;
 * Angular ;
 * Bootstrap ;
-* NodeJS 18 ;
+* NodeJS ;
 * Numpy ;
 * Matplotlib ;
 * OpenCV 4 ;
