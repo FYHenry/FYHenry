@@ -15,7 +15,7 @@
 
 ## Autres dépôts
 
-[Codeberge](https://codeberg.org/FHenry)
+[Codeberg](https://codeberg.org/FHenry)
 
 [Forge April](https://forge.april.org/fhenry2)
 
