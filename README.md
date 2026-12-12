@@ -9,11 +9,19 @@
 
 # FYHenry
 
+![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=FYHenry&show=reviews&show_icons=true&theme=dark)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=FYHenry&langs_count=3&theme=dark)](https://github.com/FYHenry/github-readme-stats)
+
 ## Autres dépôts
 
 [Codeberge](https://codeberg.org/FHenry)
 
 [Forge April](https://forge.april.org/fhenry2)
+
+## Contribution
+
+* [Inote](https://github.com/orgs/InoteBackup2 "Organisation")
 
 ## Identité
 
@@ -28,7 +36,7 @@
 ## Système
 
 * Boîtier : Punisher ;
-* MB : Gigabyte B450 Aorus Elite V2 ;
+* MB : Gigabyte B450 Aorus Elite v2 ;
 * CPU : AMD Ryzen 7 2700X ;
 * GPU : AMD Radeon RX 580 ;
 * RAM : Kingston 2x8 GiB
